@@ -103,6 +103,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 |---|---|
 | [Automates finis : déterminiser et minimiser, exercices corrigés](https://youtu.be/DWeajOx1au4) | [automates-finis](https://github.com/SkillMakers/automates-finis) |
 | [Réseaux de Petri : cours et exercices corrigés (graphe de marquage)](https://youtu.be/rhRuo28aUmY) | [reseaux-petri](https://github.com/SkillMakers/reseaux-petri) |
+| [Théorie des graphes : cours et exercices corrigés (Euler, Kruskal)](https://youtu.be/whrXb1vcj54) | [theorie-graphes](https://github.com/SkillMakers/theorie-graphes) |
 
 ---
 
