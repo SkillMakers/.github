@@ -47,12 +47,13 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 |---|---|
 | [Clean Architecture vs Architecture Hexagonale (Spring Boot)](https://youtu.be/2Pm8YNc01iE) | [clean-vs-hexagonale](https://github.com/SkillMakers/clean-vs-hexagonale) |
 
-## IA pour développeurs Java
+## IA pour développeurs
 
 | Vidéo | Code |
 |---|---|
 | [MCP en Java : créer un serveur MCP avec Spring AI](https://youtu.be/2KQbDih_W9A) | [spring-ai-mcp](https://github.com/SkillMakers/spring-ai-mcp) |
 | [Organiser un projet avec Claude Code : CLAUDE.md, skills, hooks](https://youtu.be/vhYtbEZEqfc) | [claude-code-projet](https://github.com/SkillMakers/claude-code-projet) |
+| [Coder un agent IA en Python : architecture et projet complet](https://youtu.be/BBNs8PRl59g) | [agent-ia-python](https://github.com/SkillMakers/agent-ia-python) |
 
 ## Structures de données en C
 
