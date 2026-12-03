@@ -51,6 +51,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 
 | Vidéo | Code |
 |---|---|
+| [Spring AI : créer un RAG en Java (le guide complet)](https://youtu.be/mG5gq4BUr6U) | [spring-ai-rag](https://github.com/SkillMakers/spring-ai-rag) |
 | [MCP en Java : créer un serveur MCP avec Spring AI](https://youtu.be/2KQbDih_W9A) | [spring-ai-mcp](https://github.com/SkillMakers/spring-ai-mcp) |
 | [Organiser un projet avec Claude Code : CLAUDE.md, skills, hooks](https://youtu.be/vhYtbEZEqfc) | [claude-code-projet](https://github.com/SkillMakers/claude-code-projet) |
 | [Coder un agent IA en Python : architecture et projet complet](https://youtu.be/BBNs8PRl59g) | [agent-ia-python](https://github.com/SkillMakers/agent-ia-python) |
