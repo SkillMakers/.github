@@ -74,6 +74,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Portes logiques et circuits combinatoires : exercices corrigés](https://youtu.be/_3MNWA6zcT0) | [portes-logiques](https://github.com/SkillMakers/portes-logiques) |
 | [Binaire, hexadécimal et complément à deux : exercices corrigés](https://youtu.be/BoxiOoZ0jks) | [numeration](https://github.com/SkillMakers/numeration) |
 | [Système d'exploitation : cours complet et exercices corrigés](https://youtu.be/AN90mmJMCK0) | [systeme-exploitation](https://github.com/SkillMakers/systeme-exploitation) |
+| [Circuits séquentiels : bascules et compteurs, exercices corrigés](https://youtu.be/gWL5KLx3vJM) | [circuits-sequentiels](https://github.com/SkillMakers/circuits-sequentiels) |
 
 ## Réseaux
 
