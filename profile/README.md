@@ -83,6 +83,12 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Modèle OSI et TCP/IP : cours et exercices corrigés](https://youtu.be/svfbkOfh6xk) | [modele-osi](https://github.com/SkillMakers/modele-osi) |
 | [Chiffrement symétrique et asymétrique, hachage et RSA : exercices](https://youtu.be/WtXDnlro-eg) | [cryptographie](https://github.com/SkillMakers/cryptographie) |
 
+## Bases de données
+
+| Vidéo | Code |
+|---|---|
+| [Diagramme de classe UML vers modèle relationnel : exercices corrigés](https://youtu.be/I2Pxuv14Lzk) | [uml-vers-relationnel](https://github.com/SkillMakers/uml-vers-relationnel) |
+
 ## Python
 
 | Vidéo | Code |
