@@ -100,6 +100,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Récursivité en Python : cours et exercices corrigés](https://youtu.be/H3YqGaEbOZw) | [algorithmes-python/recursivite](https://github.com/SkillMakers/algorithmes-python/tree/main/recursivite) |
 | [Machine Learning en Python : le cours complet (scikit-learn)](https://youtu.be/kYQnnTxdohE) | [machine-learning-python](https://github.com/SkillMakers/machine-learning-python) |
 | [Listes en Python : exercices corrigés (du débutant à l'examen)](https://youtu.be/zZxtIjURoF4) | [algorithmes-python/listes](https://github.com/SkillMakers/algorithmes-python/tree/main/listes) |
+| [Régression linéaire : cours et exercices corrigés (en Python)](https://youtu.be/_MCIG5aKVoQ) | [regression-lineaire](https://github.com/SkillMakers/regression-lineaire) |
 
 ## Gestion de projet
 
