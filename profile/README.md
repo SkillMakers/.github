@@ -102,6 +102,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Machine Learning en Python : le cours complet (scikit-learn)](https://youtu.be/kYQnnTxdohE) | [machine-learning-python](https://github.com/SkillMakers/machine-learning-python) |
 | [Listes en Python : exercices corrigés (du débutant à l'examen)](https://youtu.be/zZxtIjURoF4) | [algorithmes-python/listes](https://github.com/SkillMakers/algorithmes-python/tree/main/listes) |
 | [Régression linéaire : cours et exercices corrigés (en Python)](https://youtu.be/_MCIG5aKVoQ) | [regression-lineaire](https://github.com/SkillMakers/regression-lineaire) |
+| [Algorithmique : exercices corrigés (pseudo-code et Python)](https://youtu.be/kM3urlDvIiw) | [algorithmes-python/algorithmique](https://github.com/SkillMakers/algorithmes-python/tree/main/algorithmique) |
 
 ## Gestion de projet
 
