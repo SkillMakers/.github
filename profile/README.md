@@ -105,6 +105,12 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Régression linéaire : cours et exercices corrigés (en Python)](https://youtu.be/_MCIG5aKVoQ) | [regression-lineaire](https://github.com/SkillMakers/regression-lineaire) |
 | [Algorithmique : exercices corrigés (pseudo-code et Python)](https://youtu.be/kM3urlDvIiw) | [algorithmes-python/algorithmique](https://github.com/SkillMakers/algorithmes-python/tree/main/algorithmique) |
 
+## Développement web (Angular)
+
+| Vidéo | Code |
+|---|---|
+| [Angular 22 : les bases (composants, signals, routes)](https://youtu.be/0TvspS6U_PE) | [angular-bases](https://github.com/SkillMakers/angular-bases) |
+
 ## Gestion de projet
 
 | Vidéo | Code |
