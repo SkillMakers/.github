@@ -90,6 +90,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | Vidéo | Code |
 |---|---|
 | [Diagramme de classe UML vers modèle relationnel : exercices corrigés](https://youtu.be/I2Pxuv14Lzk) | [uml-vers-relationnel](https://github.com/SkillMakers/uml-vers-relationnel) |
+| [Jointures SQL : INNER, LEFT, RIGHT, FULL JOIN (exercices corrigés)](https://youtu.be/kNJ5RXz8JR8) | [jointures-sql](https://github.com/SkillMakers/jointures-sql) |
 
 ## Python
 
