@@ -42,6 +42,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Design patterns en Java : les 5 essentiels (et leurs pièges)](https://youtu.be/2T7xN7htUTw) | [design-patterns-java](https://github.com/SkillMakers/design-patterns-java) |
 | [Clean code et principes SOLID en Java : exemples et pièges](https://youtu.be/VdOheLt0XZs) | [clean-code-java](https://github.com/SkillMakers/clean-code-java) |
 | [Programmation orientée objet (POO) : cours et exercices corrigés](https://youtu.be/8MAGEsrVTCM) | [poo-java](https://github.com/SkillMakers/poo-java) |
+| [Java 21 vs Java 25 : faut-il migrer ? Testé sur un vrai projet](https://youtu.be/VvHsio7wrC0) | [java-21-25](https://github.com/SkillMakers/java-21-25) |
 
 ## Architecture
 
