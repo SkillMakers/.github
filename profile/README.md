@@ -11,6 +11,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 
 | Vidéo | Code |
 |---|---|
+| [Reverse proxy, load balancer, API gateway : la différence (Nginx)](https://youtu.be/pU1Go68mf_Q) | [reverse-proxy](https://github.com/SkillMakers/reverse-proxy) |
 | [Spring Batch : tuto complet et 6 pièges (Spring Boot 4)](https://youtu.be/mDkXkbltBIs) | [spring-batch](https://github.com/SkillMakers/spring-batch) |
 | [API REST : c'est quoi ? Le cours complet (verbes, codes HTTP, pièges)](https://youtu.be/Ybs4qIBZHHk) | [api-rest](https://github.com/SkillMakers/api-rest) |
 | [Spring Boot : bean, injection de dépendances, @Transactional, DTO](https://youtu.be/5PwWRTVJ8cg) | [spring-concepts](https://github.com/SkillMakers/spring-concepts) |
