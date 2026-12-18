@@ -44,6 +44,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Clean code et principes SOLID en Java : exemples et pièges](https://youtu.be/VdOheLt0XZs) | [clean-code-java](https://github.com/SkillMakers/clean-code-java) |
 | [Programmation orientée objet (POO) : cours et exercices corrigés](https://youtu.be/8MAGEsrVTCM) | [poo-java](https://github.com/SkillMakers/poo-java) |
 | [Java 21 vs Java 25 : faut-il migrer ? Testé sur un vrai projet](https://youtu.be/VvHsio7wrC0) | [java-21-25](https://github.com/SkillMakers/java-21-25) |
+| [Gestion des exceptions en Java : le cours complet (et les pièges)](https://youtu.be/PH0c0_lZBnA) | [exceptions-java](https://github.com/SkillMakers/exceptions-java) |
 
 ## Architecture
 
