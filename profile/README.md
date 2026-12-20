@@ -24,6 +24,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 |---|---|
 | [Dockeriser une application Spring Boot : le guide complet](https://youtu.be/t_4a_QeRk5A) | [spring-boot-docker](https://github.com/SkillMakers/spring-boot-docker) |
 | [GitLab CI/CD : tutoriel complet (Spring Boot)](https://youtu.be/0b-35GB9BXM) | [gitlab-ci-spring-boot](https://github.com/SkillMakers/gitlab-ci-spring-boot) |
+| [GitHub Actions : pipeline CI/CD complet pour Spring Boot](https://youtu.be/7TQ2NFFCBw0) | [github-actions-spring-boot](https://github.com/SkillMakers/github-actions-spring-boot) |
 
 ## Kubernetes pour développeurs Java
 
