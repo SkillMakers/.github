@@ -81,6 +81,7 @@ Un dépôt par vidéo : le lien de la description mène directement au bon code,
 | [Binaire, hexadécimal et complément à deux : exercices corrigés](https://youtu.be/BoxiOoZ0jks) | [numeration](https://github.com/SkillMakers/numeration) |
 | [Système d'exploitation : cours complet et exercices corrigés](https://youtu.be/AN90mmJMCK0) | [systeme-exploitation](https://github.com/SkillMakers/systeme-exploitation) |
 | [Ordonnancement des processus : exercices corrigés (FIFO, SJF, RR)](https://youtu.be/FxtT6s1D9W8) | [ordonnancement](https://github.com/SkillMakers/ordonnancement) |
+| [Gestion de la mémoire : pagination, segmentation, exercices corrigés](https://youtu.be/qIc2cEC5Hac) | [gestion-memoire](https://github.com/SkillMakers/gestion-memoire) |
 | [Circuits séquentiels : bascules et compteurs, exercices corrigés](https://youtu.be/gWL5KLx3vJM) | [circuits-sequentiels](https://github.com/SkillMakers/circuits-sequentiels) |
 
 ## Réseaux
